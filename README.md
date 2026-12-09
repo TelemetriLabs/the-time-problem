@@ -7,7 +7,8 @@ An independent research publication by TelemetriLabs.
 
 **Published:** 9 December 2026
 
-**Research paper:** https://www.telemetrilabs.com/research/the-time-problem <br>
+**Research paper:** https://www.telemetrilabs.com/research/the-time-problem 
+
 **Research DOI:** [10.5281/zenodo.25020111](https://doi.org/10.5281/zenodo.25020111)
 
 ## Overview
