@@ -13,6 +13,14 @@ repository-code: "https://github.com/TelemetriLabs/the-time-problem"
 license:
   - MIT
   - CC-BY-4.0
+preferred-citation:
+  type: report
+  authors:
+    - name: TelemetriLabs
+  title: "The Time Problem: What timestamp evidence supports in distributed monitoring for operational technology"
+  year: 2026
+  doi: 10.5281/zenodo.25020111
+  url: "https://www.telemetrilabs.com/research/the-time-problem"
 keywords:
   - ICS
   - OT security
