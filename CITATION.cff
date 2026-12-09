@@ -1,6 +1,3 @@
-cd ~/time-problem-lab
-
-cat > CITATION.cff <<'EOF'
 cff-version: "1.2.0"
 message: "If you use this research or its supporting materials, please cite the accompanying research paper."
 title: "The Time Problem: Experimental Evidence and Reproducibility Materials"
@@ -34,4 +31,3 @@ preferred-citation:
   year: 2026
   doi: "10.5281/zenodo.25020111"
   url: "https://doi.org/10.5281/zenodo.25020111"
-EOF
