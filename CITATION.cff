@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this research or its supporting materials, please cite this work."
+title: "The Time Problem: What timestamp evidence supports in distributed monitoring for operational technology"
+type: dataset
+authors:
+  - family-names: Tesla
+    given-names: Rugero
+    affiliation: TelemetriLabs
+version: "1.0.0"
+date-released: 2026-12-09
+url: "https://www.telemetrilabs.com/research/the-time-problem"
+repository-code: "https://github.com/TelemetriLabs/the-time-problem"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - ICS
+  - OT security
+  - timestamp provenance
+  - clock synchronization
+  - event correlation
+  - incident reconstruction
+  - security assurance
